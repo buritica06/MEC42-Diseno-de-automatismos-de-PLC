@@ -47,3 +47,4 @@ Cada carpeta tiene su propio README con más detalles.
 Cada `push` a `main` ejecuta las pruebas de todos los sitios, los compila y los publica en GitHub Pages con [`deploy.yml`](.github/workflows/deploy.yml).
 
 Si el paso «Publicar» falla con un error 500 o 502 de GitHub, usa **Re-run failed jobs** en la ejecución.
+
